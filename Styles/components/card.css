@@ -1,0 +1,51 @@
+.card {
+    display: flex;
+    margin-block: 80px;
+    gap: 40px;
+    
+}
+
+.card h2 {
+    color: var(--clr-primary-1);
+    font-weight: 700px;
+    margin: 0 82px 58px 0 ;
+    font-size: 1.75em;
+    text-transform: uppercase;
+}
+
+.card p{
+    margin: 0 50px 44px 0;    
+}
+
+.card button {
+    display: flex;
+    height: 40px;
+    color: var(--clr-primary--4);
+    border:  2.4px solid var(--clr-primary--4);
+    background-color: transparent;
+    font-family: inherit;
+    font-weight: 700;
+    border-radius: 999px;
+    font-size: 1rem;
+    padding: 0.5em 1.5em;
+    text-align: center;
+    align-items: center;
+}
+
+.card button:hover {
+    color: var(--clr-brand-base);
+    border:  2px solid var(--clr-brand-base);
+}
+
+.card button:hover span {
+    display: inline;
+}
+
+
+.card button span{
+    color: black;
+    margin-left: 5px;
+    font-weight:bolder;
+    font-size: 1.1rem;
+    display: none;
+}

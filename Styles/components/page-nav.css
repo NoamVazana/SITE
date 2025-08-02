@@ -1,0 +1,23 @@
+.page-nav{
+    display: flex;
+    justify-content: space-between;
+    height: 45px;
+    align-items: flex-end;
+    font-size: 1.125em;
+    font-weight: 700;
+    line-height: 21.6px;
+    margin-bottom: 31px;
+    color: var(--clr-primary--1);
+}
+
+.page-nav span span{
+    color: black;
+}
+
+.previous:hover span, .next:hover span{
+    color: var(--clr-brand-base)
+}
+
+.previous:hover, .next:hover  {
+    color: var(--clr-brand-base)
+}

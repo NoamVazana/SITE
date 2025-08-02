@@ -6,61 +6,69 @@
     <title>Design2Live</title>
     <link rel="stylesheet" href="Styles/styles.css">
 </head>
-<body>
-    <header class="main-header">
-        <div class="logo">Blogin</div>
-        <nav class="main-nav">
-            <ul>
-                <li><a href="#">Journal</a></li>
-                <li><a href="#">About</a></li>
-                <li><a href="#">Work</a></li>
-                <li><a href="#">Content</a></li>
-            </ul>
-        </nav>
+<body class="root main-layout">
+
+    <header class="main-header main-layout full">
+        <div class="header-inner flex align-center space-between">
+            <div class="logo">Blogin<span>.</span></div>
+            <nav class="main-nav">
+                <ul class="flex clean-list">
+                    <li><a href="#">Journal</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Work</a></li>
+                    <li><a href="#">Content</a></li>
+                </ul>
+            </nav>
+        </div>
     </header>
+
     <main class="main-content">
 
         <div class="card">
             <img src="/img/001.jpg" alt="" class="card-image">
-            <h2 class="card-title">Duis aute irure dolor in henderit in voluptate.</h2>
-            <p class="card-text">
-                Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commo doconsequat, sunt in culpa qui officia deserunt mollit anim id est laborum. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur...
-            </p>
-            <button class="continue-reading">Continue Reading</button>
+            <div class="text-content">
+                <h2 class="card-title">Duis aute irure dolor in henderit in voluptate.</h2>
+                <p class="card-text">
+                    Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commo doconsequat, sunt in culpa qui officia deserunt mollit anim id est laborum.<br><br>
+                    Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur...
+                </p>
+                <button class="continue-reading">Continue Reading <span>→</span></button>
+            </div>
         </div>
         
         <div class="card">
             <img src="/img/002.jpg" alt="" class="card-image">
-            <h2 class="card-title">Duis aute irure dolor in henderit in voluptate.</h2>
-            <p class="card-text">
-                Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commo doconsequat, sunt in culpa qui officia deserunt mollit anim id est laborum. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur...
-            </p>
-            <button class="continue-reading">Continue Reading</button>            
+            <div class="text-content">
+                <h2 class="card-title">Duis aute irure dolor in henderit in voluptate.</h2>
+                <p class="card-text">
+                    Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commo doconsequat, sunt in culpa qui officia deserunt mollit anim id est laborum.<br><br>
+                    Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur...
+                </p>
+                <button class="continue-reading">Continue Reading <span>→</span></button>
+            </div>      
         </div>
         
         <div class="card">
             <img src="/Img/003.jpg" alt="" class="card-image">
-            <h2 class="card-title">Duis aute irure dolor in henderit in voluptate.</h2>
-            <p class="card-text">
-                Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commo doconsequat, sunt in culpa qui officia deserunt mollit anim id est laborum. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur...
-            </p>
-            <button class="continue-reading">Continue Reading</button>
+            <div class="text-content">
+                <h2 class="card-title">Duis aute irure dolor in henderit in voluptate.</h2>
+                <p class="card-text">
+                    Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commo doconsequat, sunt in culpa qui officia deserunt mollit anim id est laborum.<br><br> 
+                    Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur...
+                </p>
+                <button class="continue-reading">Continue Reading <span>→</span></button>
+            </div>
         </div>       
     </main>
-    <section class="page-navigation">
-        <div class="previous">
-            <ul>
-                <li>Previous</li>
-                <li>←</li>
-            </ul>
-            <ul>
-                <li>Next</li>
-                <li>→</li>
-            </ul>
-        </div>
+
+    <section class="page-nav">
+        <span class="previous"><span>←</span>Previous</span>
+        <span class="next">Next <span>→</span></span>
+
     </section>
+
     <footer class="main-footer">
-        <div class="logo">Blogin</div>
+        <div class="logo">Blogin<span>.</span></div>
         <small>© 2014 Blogin.com - All Rights Reserved - Find more free Templates at <a href="#">Pixelhint.com</a></small>
         <div class="socials-container">
             <div class="facebook">

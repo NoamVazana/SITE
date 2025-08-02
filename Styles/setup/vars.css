@@ -1,0 +1,13 @@
+:root {
+    /* pallet */
+    
+    --clr-primary-2: #000000;
+    --clr-primary-1: #4F4E4E;
+    --clr-primary-base: #606060;
+    --clr-primary--1:#818181;
+    --clr-primary--2:#939292;
+    --clr-primary--3:#A6A6A6;
+    --clr-primary--4:#C2C2C2;
+
+    --clr-brand-base:#58C93A;
+}
