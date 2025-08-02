@@ -1,0 +1,48 @@
+.main-footer {
+    background-color: #F8F8F8;
+    justify-items: center;
+    height: 315px;
+}
+
+.main-footer .logo {
+    margin-top: 80px;
+    color: black;
+}
+.main-footer small {
+    margin-top: 22px;
+    margin-bottom: 28px;
+}
+
+.socials-container{
+    gap: 20px;
+    margin-bottom: 80px;
+    height: 40px;
+
+}
+
+.socials-container div{
+    display: flex;
+    background-color: #E5E5E5;
+    width: 40px;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+}
+
+.socials-container div:hover {
+    cursor: pointer; 
+}
+
+.facebook:hover {
+    background-color: #516FAD;
+}
+
+.twitter:hover:hover {
+    background-color: #2d99e6;
+}
+.be:hover {
+    background-color: #4ad44e;
+}
+.website:hover {
+    background-color: #e9ab4e;
+}

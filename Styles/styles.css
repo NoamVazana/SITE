@@ -13,6 +13,7 @@
 @import url('/Styles/components/main-nav.css');
 @import url('/Styles/components/card.css');
 @import url('/Styles/components/page-nav.css');
+@import url('/Styles/components/main-footer.css');
 
 /* MQ */
 @import url('setup/mq.css');
